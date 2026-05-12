@@ -2,7 +2,7 @@
 * [[Home]]
 * [[Introduction]]
   * [[Pipeline summary ]]
-    * [[ GroupC_alpha_beta_metrics_explanation ]]
+  * [[ GroupC_alpha_beta_metrics_explanation ]]
 * [[Usage]]
   * [[Running the pipeline]]
 * [[Parameters]]
