@@ -1,9 +1,9 @@
 ### Table of contents
 * [[Home]]
 * [[Introduction]]
-  * [[ GroupC_alpha_beta_metrics_explanation ]]
 * [[Usage]]
   * [[Running the pipeline]]
+  * [[ GroupC_alpha_beta_metrics_explanation ]]
 * [[Parameters]]
 * [[Output]]
 
