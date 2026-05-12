@@ -3,6 +3,8 @@ This document describes the output produced by the pipeline.
 
 After execution, the pipeline creates the directories listed below within the results folder. Note that all paths are relative to the top-level directory.
 
+**PLEASE INDICATE THE DIRECTORIES WHERE YOUR OUTPUTS ARE STORED**
+
 ## Preprocessing
 ### FastQC
 **FastQC** creates a report containing the quality metrics for each untrimmed raw fastq file.
