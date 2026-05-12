@@ -3,10 +3,10 @@ Alpha diversity quantifies the diversity of microbes within a single sample, enc
 
 Alpha diversity metrics used in more than 65 microbiome studies were grouped into four categories following an exhaustive theoretical analysis (Cassol et al., 2025): 
 
-> richness: Chao1, ACE, Fisher, Margalef, Menhinick, Observed, and Robbins 
-> evenness: Berger-Parker, Dominance, Simpson, ENSPIE, Gini, McIntosh, and Strong 
-> phylogenetics: Faith
-> information: Shannon, Brillouin, Heip, and Pielou.
+1. richness: Chao1, ACE, Fisher, Margalef, Menhinick, Observed, and Robbins 
+1. evenness: Berger-Parker, Dominance, Simpson, ENSPIE, Gini, McIntosh, and Strong 
+1. phylogenetics: Faith
+1. information: Shannon, Brillouin, Heip, and Pielou.
 
 The analyses revealed that many of these metrics are highly correlated, meaning that greater formula complexity does not necessarily yield more informative results. The authors therefore recommend reporting at least one metric per category, prioritizing the simplest option with behavior representative of its counterparts (Cassol et al., 2025).
 
