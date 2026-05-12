@@ -1,7 +1,3 @@
-# How to run the pipeline?
-
-The typical command for running the pipeline is:
-
 ## Input specifications
 The input data can be passed to the pipeline using the parameters: (to fill)
 And the necessary input types are the following: 
