@@ -3,7 +3,7 @@
 * [[Introduction]]
 * [[Usage]]
   * [[Input specifications]]
-  * [[ GroupC_alpha_beta_metrics_explanation ]]
+  * [[Metrics explanation]]
 * [[Parameters]]
 * [[Output]]
 
