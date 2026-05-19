@@ -3,6 +3,7 @@ agb2026 is a bioinformatics analysis pipeline used for analyzing the V4 region f
 
 # Pipeline summary (to be completed)
 Currently the pipeline performs the following steps:
-* Trimming of reads (Cutadapt)
-* Sequencing quality control (FastQC)
-* Pipeline QC summaries (MultiQC)
+1. Sequencing quality control (FastQC)
+2. Trimming of reads (Cutadapt)
+3. Sequencing quality control (FastQC)
+4. Pipeline QC summaries (MultiQC)
