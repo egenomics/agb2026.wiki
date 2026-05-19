@@ -1,1 +1,0 @@
-This wiki is to document our process in analyzing a microbiome 16s (v4) analysis of two groups totaling 45 subjects, given a control diet and   an experimental diet. Samples were taken from each group and sequenced. This Project then utilizes HPC Marenostrum 5 and Nextflow to analyze the data and create an interactive report for potential clinical use. 
