@@ -1,5 +1,5 @@
 # Introduction
-agb2026 is a bioinformatics analysis pipeline used for analyzing the V4 region from the 16S rRNA gene amplicons, sequenced with paired-end or single-end Illumina. 
+agb2026 is a bioinformatics analysis pipeline used for analyzing the V4 subfragment from the 16S rRNA gene amplicons, sequenced with paired-end or single-end Illumina. 
 
 # Pipeline summary (to be completed)
 Currently the pipeline performs the following steps:
@@ -7,3 +7,21 @@ Currently the pipeline performs the following steps:
 2. Trimming of reads (Cutadapt)
 3. Sequencing quality control (FastQC)
 4. Pipeline QC summaries (MultiQC)
+
+## Origin of the data
+For evaluating the functionality of this pipeline, we are using a curated subset of the American Gut Project (AGP) dataset.
+The original subset contained 649 samples, and can be retrieved from Qiita using the study ID (10317) and the prep information ID (1834).
+
+The paper related with this study is:"American Gut: an Open Platform for Citizen Science Microbiome Research" https://doi.org/10.1128/mSystems.00031-18
+
+From the initial Qiita subset, we have selected the fecal samples that passed the filters that we defined to create a group of controls and a group of patients characterized for having an autoimmune disease. This selection of the samples can be reproduced by executing the script `src_cleaning_metadata.ipynb` over the `sample_information_from_prep_1834.tsv` that is available in ****X**** folder.
+
+* The ****control group**** was selected attending to their BMI (only 'normal' BMI was selected) and the absence of a list of diseases (see src_cleaning_metadata.ipynb).
+* The ****case group**** was formed by patients suffering from a autoimmune disease and that didn't suffer from the following diseases: cancer, diabetes, fungal overgrowth, IBD, IBS, kidney disease, liver disease, sibo or C. difficile. Those diseases were selected due to their strong impact over gut microbiome. 
+
+Finally, each group was formed by ****X**** number of samples.
+
+In addition to the health-related filters used to select the samples, the variables present in the original metadata have gone over a cleaning process to only maintain those variables that could be provided in a clinical environment (e.g. collected in a hospital).
+
+## Characteristics of the data
+The data used to evaluate the pipeline is single-end and was generated using Illumina MiSeq.
