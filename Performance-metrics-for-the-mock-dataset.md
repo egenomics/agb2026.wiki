@@ -1,6 +1,6 @@
 # How to Choose Suitable Performance Metrics for a 16S Metagenomics Dataset
 
-To evaluate the performance of a metagenomics pipeline, classification accuracy was assessed at both the genus and species levels. Higher taxonomic ranks were not considered in this analysis. If classification was possible at the genus level but not at the species level, the taxonomic label was assigned to the corresponding genus and marked as *"unclassified"* at the species level, following the approach described by Van Uffelen et al. (2024).
+To evaluate the performance of a metagenomics pipeline, metrics was assessed at both the genus and species levels. Higher taxonomic ranks were not considered in this analysis and if classification was possible at the genus level but not at the species level, the taxonomic label was assigned to the corresponding genus and marked as "unclassified" at the species level, following the approach described by Van Uffelen et al. (2024).
 
 Several commonly used performance metrics were applied, including **precision**, **recall**, and **F1-score**. These metrics are based on the numbers of:
 
@@ -18,9 +18,7 @@ The reference table corresponds to the expected composition of the mock communit
 
 Precision describes the proportion of correctly detected taxa among all detected taxa.
 
-\[
-Precision = \frac{TP}{TP + FP}
-\]
+<img width="298" height="103" alt="image" src="https://github.com/user-attachments/assets/3d540838-db65-44ba-9c7a-acfab5e79f11" />
 
 A low precision value indicates that many false-positive taxa were detected.
 
@@ -30,9 +28,7 @@ A low precision value indicates that many false-positive taxa were detected.
 
 Recall describes the proportion of correctly detected taxa among all taxa that are truly present in the reference dataset.
 
-\[
-Recall = \frac{TP}{TP + FN}
-\]
+<img width="298" height="103" alt="image" src="https://github.com/user-attachments/assets/f9b43a27-2d0a-48aa-a7b6-b0fca9866b80" />
 
 A low recall value indicates that many expected taxa were missed by the pipeline.
 
@@ -42,9 +38,7 @@ A low recall value indicates that many expected taxa were missed by the pipeline
 
 The F1-score is the harmonic mean of precision and recall, combining both metrics into a single performance measure.
 
-\[
-F1 = 2 \times \frac{Precision \times Recall}{Precision + Recall}
-\]
+<img width="736" height="126" alt="image" src="https://github.com/user-attachments/assets/0c8ef319-8943-4057-bed0-84621888c4ee" />
 
 The F1-score penalizes extreme imbalances between precision and recall, making it especially useful when both false positives and false negatives are important.
 
