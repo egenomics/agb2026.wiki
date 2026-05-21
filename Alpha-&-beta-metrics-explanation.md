@@ -14,7 +14,7 @@ Accordingly, the following metrics were selected. For richness, Observed feature
 
 For beta diversity, Bray–Curtis and similar non-compositional distances are more sensitive to dominant taxa when abundance is highly skewed, whereas Weighted UniFrac accounts for abundance differences and phylogenetic relationships, giving a more balanced view across dominant and rare taxa (Fuschi et al., 2025).
 
---
+---
 **Reference**
 
 Fuschi A, Merlotti A, Remondini D. Microbiome data: tell me which metrics and I will tell you which communities. ISME Commun. 2025 Jul 24;5(1):ycaf125. doi: 10.1093/ismeco/ycaf125. PMID: 40800617; PMCID: PMC12342790
