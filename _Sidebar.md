@@ -4,7 +4,7 @@
 * [[Usage]]
   * [[Input specifications]]
   * [[Performance metrics for the mock dataset]]
-  * [[Metrics explanation]]
+  * [[Alpha & beta metrics explanation]]
 * [[Parameters]]
 * [[Output]]
 
