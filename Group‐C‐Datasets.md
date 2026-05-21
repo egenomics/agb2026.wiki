@@ -87,7 +87,3 @@ data/
 │   └── ... (H2O control runs)
 └── ground_truth/
     └── ground_truth_PRJEB10949.tsv
-```
-
-Raw FASTQ files are stored on the cluster only, not in this repository.  
-Cluster path: *(to be updated)*
