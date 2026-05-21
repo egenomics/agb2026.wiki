@@ -2,7 +2,7 @@
 
 To evaluate the performance of a metagenomics pipeline, metrics was assessed at both the genus and species levels. Higher taxonomic ranks were not considered in this analysis and if classification was possible at the genus level but not at the species level, the taxonomic label was assigned to the corresponding genus and marked as "unclassified" at the species level, following the approach described by Van Uffelen et al. (2024).
 
-Several commonly used performance metrics were applied, including **precision**, **recall**, and **F1-score**. These metrics are based on the numbers of:
+Several commonly used performance metrics were applied, including precision, recall, and F1-score. These metrics are based on the numbers of:
 
 - **True Positives (TP):** taxa correctly identified and present in the reference table.
 - **False Positives (FP):** taxa detected by the pipeline but absent from the reference table.
