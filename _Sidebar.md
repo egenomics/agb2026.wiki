@@ -5,8 +5,11 @@
   * [[Input specifications]]
   * [[Pipeline development]]
      * [[ Preprocessing ]]
-  * [[Performance metrics for the mock dataset]]
-  * [[Alpha & beta metrics explanation]]
+     * [[ Analysis ]]
+     * [[ Validation ]]
+       * [[Performance metrics for the mock dataset]]
+       * [[Alpha & beta metrics explanation]]
+     * [[ Reporting ]]
 * [[Parameters]]
 * [[Output]]
 
