@@ -8,11 +8,12 @@ And the necessary input types are the following:
 The Sample sheet may be provided to the pipeline by indicating the path to the folder that contains it.
 The Sample sheet provided to the pipeline must fulfill these requirements:
 * File extension: `.csv`
-* It needs these columns: sample (SRA ID), fastq_1 (path to fastq file), fastq_2 (path to fastq file).
+* It needs these columns: `sample` (SRA ID), `fastq_1` (path to fastq file), `fastq_2` (path to fastq file).
 
 ### Metadata input
 The metadata file may be provided to the pipeline by indicating the path to the folder that contains them. 
 * File extension: `.tsv`
+* It needs these columns: `sra_id`, `healthy`.
 
 ### FastQ input
 * It is provided to the pipeline through the path indicated in the sample sheet.
