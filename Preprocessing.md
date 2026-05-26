@@ -9,5 +9,13 @@
 * `.zip` FastQC report.
 
 ## Cutadapt
+**Description**: Cutadapt is a trimming tool for sequenced reads. Its function is remove adapters, primers and regions that are not necessary for the analysis of fastq files. 
 
+**Input**:
+* `.fastq.gz` FASTQ files (single-end or paired-end)
+
+**Output**:
+* `.trim.fastq.gz` FASTQ trimmed files
+* `.log` log statistical files
+ 
 ## MultiQC
