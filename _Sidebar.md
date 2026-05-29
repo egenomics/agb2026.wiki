@@ -2,6 +2,7 @@
 * [[Introduction]]
 * [[Usage and Pipeline description ]]
   * [[Input specifications]]
+  * [[Data adaptation for clinical context]]
   * [[ Preprocessing ]]
   * [[ Analysis ]]
   * [[ Validation steps]]
