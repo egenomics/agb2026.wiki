@@ -26,7 +26,7 @@ In addition to the health-related filters used to select the samples, the variab
 ## Characteristics of the data
 The data used to evaluate the pipeline is **single-end** and was generated using the **Illumina MiSeq** platform at UCSDMI (University of California San Diego). The sequencing data correspond to the V4 subfragment of the 16S rRNA gene. 
 
-Additional experimental and technical information for this subset, including the instrument model, amplicon-related information, and run-level metadata, is available in Qiita through the file 10317_prep_1834_20210907-154515.txt *(Prep info)*.
+Additional experimental and technical information for this subset, including the instrument model, amplicon-related information, and run-level metadata, is available in Qiita through the file 10317_prep_1834_20210907-154515.txt  *(Prep info)*.
 
 ## References
 McDonald, D., Hyde, E., Debelius, J. W., Morton, J. T., Gonzalez, A., Ackermann, G., ... & Knight, R. (2018). American Gut: an open platform for citizen science microbiome research. mSystems, 3(3), e00031-18. https://doi.org/10.1128/mSystems.00031-18
