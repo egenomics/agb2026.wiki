@@ -9,6 +9,5 @@
   * [[Performance metrics for the mock dataset]]
   * [[Alpha & beta metrics explanation]]
   * [[ Reporting ]]
-* [[Parameters]]
 * [[Output]]
 
