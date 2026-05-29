@@ -24,7 +24,7 @@ Finally, after applying these filters, the control group was formed by 65 sample
 In addition to the health-related filters used to select the samples, the variables present in the original metadata have gone over a cleaning process to only maintain those variables that could be provided in a clinical environment (e.g. collected in a hospital).
 
 ## Characteristics of the data
-The data used to evaluate the pipeline is **single-end** and was generated using **Illumina MiSeq**.
+The data used to evaluate the pipeline is **single-end** and was generated using **Illumina MiSeq**. It was generated in UCSDMI (University of California San Diego)
 
 ## References
 McDonald, D., Hyde, E., Debelius, J. W., Morton, J. T., Gonzalez, A., Ackermann, G., ... & Knight, R. (2018). American Gut: an open platform for citizen science microbiome research. mSystems, 3(3), e00031-18. https://doi.org/10.1128/mSystems.00031-18
