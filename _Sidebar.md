@@ -1,5 +1,4 @@
 ### Table of contents
-* [[Home]]
 * [[Introduction]]
 * [[Usage and Pipeline description ]]
   * [[Input specifications]]
