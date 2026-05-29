@@ -3,7 +3,7 @@
 * [[Usage and Pipeline description ]]
   * [[Input specifications]]
   * [[Data adaptation for clinical context]]
-  * [[ Preprocessing ]]
+  * [[ Preprocessing of the data ]]
   * [[ Analysis ]]
   * [[ Validation steps]]
   * [[Performance metrics for the mock dataset]]
