@@ -1,5 +1,7 @@
 # Introduction
+<p align="justify"> 
 agb2026 is a bioinformatics analysis pipeline used for analyzing the V4 subfragment from the 16S rRNA gene amplicons, sequenced with paired-end or single-end Illumina. 
+</p>
 
 ## Pipeline summary (to be completed)
 Currently the pipeline performs the following steps:
@@ -9,6 +11,8 @@ Currently the pipeline performs the following steps:
 4. Pipeline QC summaries (MultiQC)
 
 ## Origin of the data
+
+<p align="justify">
 For evaluating the functionality of this pipeline, we are using a curated subset of the American Gut Project (AGP) dataset.
 The original subset contained 649 samples, and can be retrieved from Qiita using the study ID (10317) and the prep information ID (1834).
 
@@ -22,11 +26,15 @@ From the initial Qiita subset, we have selected the fecal samples that passed th
 Finally, after applying these filters, the control group was formed by 65 samples and the case group by 16 samples.
 
 In addition to the health-related filters used to select the samples, the variables present in the original metadata have gone over a cleaning process to only maintain those variables that could be provided in a clinical environment (e.g. collected in a hospital).
+</p>
 
 ## Characteristics of the data
+<p align="justify">
+
 The data used to evaluate the pipeline is **single-end** and was generated using the **Illumina MiSeq** platform at UCSDMI (University of California San Diego). The sequencing data correspond to the V4 subfragment of the 16S rRNA gene. 
 
 Additional experimental and technical information for this subset, including the instrument model, amplicon-related information, and run-level metadata, is available in Qiita through the file 10317_prep_1834_20210907-154515.txt  *(Prep info)*.
+</p>
 
 ## References
 McDonald, D., Hyde, E., Debelius, J. W., Morton, J. T., Gonzalez, A., Ackermann, G., ... & Knight, R. (2018). American Gut: an open platform for citizen science microbiome research. mSystems, 3(3), e00031-18. https://doi.org/10.1128/mSystems.00031-18
