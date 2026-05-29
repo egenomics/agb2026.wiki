@@ -4,7 +4,7 @@
   * [[Input specifications]]
   * [[ Preprocessing ]]
   * [[ Analysis ]]
-  * [[ Validation ]]
+  * [[ Validation steps]]
   * [[Performance metrics for the mock dataset]]
   * [[Alpha & beta metrics explanation]]
   * [[ Reporting ]]
