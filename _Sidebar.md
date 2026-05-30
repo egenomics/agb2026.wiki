@@ -8,6 +8,7 @@
   * [[ Validation steps]]
   * [[Performance metrics for the mock dataset]]
   * [[Alpha & beta metrics explanation]]
+  * [[Diversity Analysis Metrics Process]]
   * [[ Reporting ]]
 * [[Output]]
 
