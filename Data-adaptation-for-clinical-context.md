@@ -41,7 +41,6 @@ A `healthy` label column (`yes`/`no`) is added and the two groups are merged int
 * `raw_metadata_1834.tsv` Intermediate file with only clinically relevant columns selected.
 * `pre_nextflow/groupA/metadata_obtain_clean/sample_information_cleaned_1834.tsv` Final cleaned metadata with case/control labels, used as pipeline input.
 * `pre_nextflow/groupA/metadata_obtain_clean/dropped_columns_summary_1834.tsv` Summary of columns removed and the reason for removal.
-
 </p>
 
 ## SRA accession retrieval
