@@ -39,8 +39,8 @@ A `healthy` label column (`yes`/`no`) is added and the two groups are merged int
 
 **Output**:
 * `raw_metadata_1834.tsv` Intermediate file with only clinically relevant columns selected.
-* `pre_nextflow/groupA/metadata_obtain_clean/sample_information_cleaned_1834.tsv` Final cleaned metadata with case/control labels, used as pipeline input.
-* `pre_nextflow/groupA/metadata_obtain_clean/dropped_columns_summary_1834.tsv` Summary of columns removed and the reason for removal.
+* `sample_information_cleaned_1834.tsv` Final cleaned metadata with case/control labels, used as pipeline input.
+* `dropped_columns_summary_1834.tsv` Summary of columns removed and the reason for removal.
 </p>
 
 ## SRA accession retrieval
@@ -52,7 +52,7 @@ A `healthy` label column (`yes`/`no`) is added and the two groups are merged int
 Samples that cannot be resolved are flagged as `NA`, reported to the user, logged to a separate file, and removed from the output. A short pause between queries is enforced to avoid overloading NCBI servers.
 
 **Input**:
-* `pre_nextflow/groupA/metadata_obtain_clean/sample_information_cleaned_1834.tsv` Cleaned metadata file.
+* `sample_information_cleaned_1834.tsv` Cleaned metadata file.
 
 **Output**:
 * `<input>_clean.tsv` Metadata file with sample-id prepended at the first column.
