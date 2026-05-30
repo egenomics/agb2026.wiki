@@ -142,7 +142,7 @@ The pipeline correctly identified 13 of 16 expected genera in the even mock comm
 
 **Known limitation:** Group A's Cutadapt step is hardcoded for the AGP 515F primer. PRJEB10949 uses Vaiomer V3-V4 primers, so primers were not removed before DADA2 processing.
 
-Full results are in `modules/groupC/phase1_system_validation/results/`.
+Full results are in `modules/groupC/phase1_system_validation/results/validation_outputs/`.
 
 ---
 
