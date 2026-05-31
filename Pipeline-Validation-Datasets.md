@@ -1,5 +1,3 @@
-# Group C - Validation Datasets
-
 ## Primary Dataset: BEI Mock Communities (PRJEB10949)
 
 **Source:** Lluch et al. 2015, PLoS ONE  
