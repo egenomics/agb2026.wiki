@@ -57,9 +57,9 @@ The validation script cross-references the flagged and passed ASVs with the grou
 
 | Metric | Description |
 |---|---|
-| **Ground truth genera (excl. Deinococcus)** | Total expected baseline mock community composition[cite: 2]. |
-| **Ground truth genera correctly passed** | ASVs matching ground truth genera that safely bypassed the filter[cite: 2]. |
-| **Non-ground-truth ASVs correctly flagged** | Contaminant ASVs correctly caught by the filter[cite: 2]. |
+| **Ground truth genera (excl. Deinococcus)** | Total expected baseline mock community composition. |
+| **Ground truth genera correctly passed** | ASVs matching ground truth genera that safely bypassed the filter. |
+| **Non-ground-truth ASVs correctly flagged** | Contaminant ASVs correctly caught by the filter. |
 | **Ground truth genera incorrectly flagged (FALSE POSITIVES)** | True ground truth genera incorrectly flagged as contaminants. |
 
 ### Interpretation of Results
