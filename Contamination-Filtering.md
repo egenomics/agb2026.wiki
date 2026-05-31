@@ -66,11 +66,11 @@ The validation script cross-references the flagged and passed ASVs with the grou
 
 The prevalence-based filtering step demonstrates extremely high specificity and successfully cleans the dataset without harming the underlying biological signal.
 
-* **Successful Contaminant Removal:** The filter correctly caught 8 non-ground-truth ASVs. These represent classic environmental and laboratory contaminants introduced during sequencing or handling, such as *Aquabacterium*, *Brucella*, *Burkholderia*, *Flavobacterium*, *Roseateles*, *Stenotrophomonas*, and *Undibacterium*.
+* **Successful Contaminant Removal:** The filter correctly caught 8 non-ground-truth ASVs.
 * **Preservation of Biological Signal:** The pipeline safely passed 21 ASVs that properly matched the 19 expected baseline ground truth genera for the mock community.
-* **False Positives:** Only a single false positive occurred (ASV16, identified as *Pseudomonas*). This is a well-documented and expected artifact in mock community benchmarking: *Pseudomonas* is notoriously both a true, intended member of the BEI mock community *and* a highly abundant, ubiquitous environmental contaminant found in laboratory water lines and PCR reagents. Because of its high abundance in the negative controls, `decontam` correctly flagged it under the prevalence logic, even though it was technically part of the mock ground truth.
+* **False Positives:** Only a single false positive occurred (ASV16, identified as *Pseudomonas*). .
 
-Full validation records can be found in `modules/groupC/phase1_system_validation/results/validation_outputs/`.
+Full validation results can be found in `modules/groupC/phase1_system_validation/results/validation_outputs/`.
 
 ---
 
