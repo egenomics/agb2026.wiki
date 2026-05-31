@@ -1,4 +1,3 @@
-# Diversity Analysis
 
 ## Table of Contents
 
