@@ -17,3 +17,10 @@ After execution, the pipeline creates the directories listed below within the re
 ### MultiQC
 **MultiQC** creates one report containing the quality metrics of all the samples in the project.
 *  To Add: why it is necessary + folder of results
+
+
+### Clinical Reports
+**Exploratory Analysis**
+- 
+**Explanatory Analysis**
+- The explanatory analysis reports aim to communicate relevant clinical data to physicians. The reports contain data regarding the overall population's (the population referring to the number of patients in the same batch) symptoms, relative abundance, and alpha and beta diversity metrics of patients compared to a healthy group.
