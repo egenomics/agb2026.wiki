@@ -8,6 +8,7 @@
   * [[Pipeline validation datasets]]
   * [[Performance metrics for the mock dataset]]
   * [[Contamination filtering]]
+  * [[Diversity Analysis]]
   * [[Alpha & beta metrics explanation]]
   * [[Diversity Analysis Metrics Process]]
   * [[ Reporting ]]
