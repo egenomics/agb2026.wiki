@@ -19,7 +19,7 @@ After execution, the pipeline creates the directories listed below within the re
 *  To Add: why it is necessary + folder of results
 
 
-### Clinical Reports
+# Clinical Reports
 **Exploratory Analysis**
 - 
 **Explanatory Analysis**
