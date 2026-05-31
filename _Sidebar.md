@@ -5,7 +5,7 @@
   * [[Data adaptation for clinical context]]
   * [[ Preprocessing of the data ]]
   * [[ Analysis ]]
-  * [[ Validation steps]]
+  * [[Pipeline validation datasets]]
   * [[Performance metrics for the mock dataset]]
   * [[Alpha & beta metrics explanation]]
   * [[Diversity Analysis Metrics Process]]
