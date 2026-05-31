@@ -5,9 +5,9 @@ Since the original dataset was retrieved from public repositories (Qiita and NCB
 
 * Clinically relevant metadata associated with each sample implemented in:
   *  `pre_nextflow/groupA/metadata_obtain_clean/cleaning_metadata.py` 
-  *  `pre_nextflow/groupA/metadata_obtain_clean/retrieve_sra.py`
 
 * Sequencing files in FASTQ format implemented in: 
+  * `pre_nextflow/groupA/fastq_obtain_clean/retrieve_sra.py`
   * `pre_nextflow/groupA/fastq_obtain_clean/download_sra.sh`
   * `pre_nextflow/groupA/fastq_obtain_clean/fasterq_dump.sh`
 
