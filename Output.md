@@ -2,14 +2,11 @@
 This document describes the output produced by the pipeline.
 
 ## Preprocessing
-### Cutadapt
-**Cutadapt** trims primer sequences from sequencing reads.
-
 ### FastQC
-**FastQC** creates a report containing the quality metrics for each untrimmed raw fastq file.
+**FastQC** creates a report containing the quality metrics for each untrimmed raw fastq file, under the form of a html or zip file.
 
 ### MultiQC
-**MultiQC** creates one report containing the quality metrics of all the samples in the project.
+**MultiQC** creates one report containing the quality metrics of all the samples in the project, under the form of a html or zip file.
 
 
 # Clinical Reports
@@ -21,7 +18,7 @@ These plots and results can be found in the results/exploratory and results/expl
 - The exploratory analysis of the post-processed data involves identifying what the contents of the samples are broadly. This portion of the ouput generally informs physicians of what to expect when looking at their individual patient data. Plots included in the exploratory analysis are The clinical co-occurrence heatmap, the demographic table, the relative % groupings of bacteria overall in the population as a heatmap, The parallel coordinates plot, the PCA plot, the tree plot and the volcano plot. Each plot is described in detail below. 
 
 ### Clinical co-occurrence heatmap
-- .This script takes a patient metadata TSV and a list of 14 clinical conditions (such as IBD, diabetes, and cardiovascular disease), binarises each condition column to 1 (diagnosed) or 0 (not diagnosed), then computes a co-occurrence matrix by performing a dot product of the binary table with its transpose — producing a count of how many patients share each pair of conditions simultaneously. The result is visualised as a heatmap using seaborn, where each cell shows the raw number of patients with both conditions; the diagonal is zeroed out to remove self-comparisons, and the plot is saved to the Nextflow provided output directory. 
+- This script takes a patient metadata TSV and a list of 14 clinical conditions (such as IBD, diabetes, and cardiovascular disease), binarises each condition column to 1 (diagnosed) or 0 (not diagnosed), then computes a co-occurrence matrix by performing a dot product of the binary table with its transpose — producing a count of how many patients share each pair of conditions simultaneously. The result is visualised as a heatmap using seaborn, where each cell shows the raw number of patients with both conditions; the diagonal is zeroed out to remove self-comparisons, and the plot is saved to the Nextflow provided output directory. 
 
 ### Demographic table
 - This script takes the patient-sample-information.tsv and generates a demographic summary table breaking down six characteristics, age, sex, BMI, diet type, exercise frequency, and antibiotic history across three groups. The overall cohort, healthy patients, and those with a condition. For each characteristic, it loops through every category value and computes the count and percentage of occurences within each group to get an overall sense of the population helping clinicians identify if any factors could be demographically related. 
