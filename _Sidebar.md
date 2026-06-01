@@ -4,7 +4,7 @@
   * [[Input specifications]]
   * [[Data adaptation for clinical context]]
   * [[ Preprocessing of the data ]]
-  * [[ Analysis ]]
+  * [[Taxonomic & Functional Analysis]]
   * [[Pipeline validation datasets]]
   * [[Performance metrics for the mock dataset]]
   * [[Contamination filtering]]
