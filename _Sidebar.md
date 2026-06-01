@@ -9,6 +9,5 @@
   * [[Performance metrics for the mock dataset]]
   * [[Contamination filtering]]
   * [[Diversity Analysis]]
-  * [[ Reporting ]]
 * [[Output]]
 
