@@ -1,8 +1,7 @@
 ## Input specifications
-The input data can be passed to the pipeline using the parameters: 
-And the necessary input types are the following: 
+The input data can be passed to the pipeline using parameters and the necessary input types are the following: 
 1. Sample sheet using `--input samplesheet.csv`: Sample sheet tab-separated, that indicates path to each samples's fastq files.
-2. Metadata input using `----metadata patients_sample_information.tsv`: File containing the sample's metadata.
+2. Metadata input using `----metadata metadata.tsv`: File containing the sample's metadata.
 
 ### Sample sheet input
 The Sample sheet may be provided to the pipeline by indicating the path to the folder that contains it.
@@ -14,6 +13,4 @@ The Sample sheet provided to the pipeline must fulfill these requirements:
 The metadata file may be provided to the pipeline by indicating the path to the folder that contains them. 
 * File extension: `.tsv`
 * It needs these columns: `sra_id`, `healthy`.
-
-### FastQ input
 
