@@ -66,7 +66,7 @@ Quantitative scenarios are evaluated with `validation_metrics.py`, using genus-l
 In addition to the standard metrics, the stress-testing workflow computes a **Δ (delta) value** for each metric — the difference between the stressed scenario and the ST00 baseline — to quantify directly how much each perturbation changes performance. These are computed by `summarize_stress_tests.py`, not by `validation_metrics.py`.
 
 ```
-Δmetric = metric_stress_condition − metric_ST00_baseline
+Δ metric = metric_stress_condition − metric_ST00_baseline
 ```
 
 | Delta metric | Negative Δ means | Positive Δ means |
