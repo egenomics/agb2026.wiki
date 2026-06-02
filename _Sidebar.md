@@ -8,6 +8,7 @@
   * [[Pipeline validation datasets]]
   * [[Performance metrics for the mock dataset]]
   * [[Contamination filtering]]
+  * [[Stress Testing]]
   * [[Diversity Analysis]]
 * [[Output]]
 
