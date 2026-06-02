@@ -220,7 +220,7 @@ These scenarios test technical robustness rather than biological accuracy. They 
 | ST06b contamination | even | 0.8125 | 0.00 | 0.0428 | 0.3645 | Detection stable, abundance affected |
 | ST06b contamination | staggered | 0.5387 | +0.07 | 0.0506 | 0.3378 | Slight increase |
 
-Detailed precision and recall values for each scenario are reported in the individual scenario sections and in stress_test_results.tsv
+Detailed precision and recall values for each scenario are reported in the individual scenario sections and in `stress_test_results.tsv`.
 
 ### Technical checks
 
